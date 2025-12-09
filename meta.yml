@@ -2,10 +2,10 @@ required_when:
 forbidden_when:
 requires:
   - meta-poc-1 >= 2.8,<4.1
-  - meta-poc-2 >= 0.4,<1.1
-  - meta-poc-3 >= 0.8,<4.5
-  - meta-poc-4 >= 1.1,<1.2
-  - meta-poc-5 >= 1.9,<3.9
+  - meta-poc-2 >= 0.5,<1.5
+  - meta-poc-3 >= 3.5,<4.1
+  - meta-poc-4 >= 2.6,<4.7
+  - meta-poc-5 >= 2.8,<3.8
 conflicts:
 provides:
 replaces:
